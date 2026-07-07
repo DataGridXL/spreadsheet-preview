@@ -1,0 +1,70 @@
+{
+  "name": "@datagridxl/spreadsheet-preview",
+  "version": "0.1.0",
+  "description": "Embeddable workbook preview component for browsers and Web Components.",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "type": "module",
+  "homepage": "https://spreadsheetpreview.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DataGridXL/spreadsheet-preview.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DataGridXL/spreadsheet-preview/issues"
+  },
+  "types": "./dist/spreadsheetpreview.d.ts",
+  "module": "./dist/spreadsheetpreview.esm.js",
+  "unpkg": "./dist/spreadsheetpreview.script.js",
+  "jsdelivr": "./dist/spreadsheetpreview.script.js",
+  "files": [
+    "dist/",
+    "docs/frameworks.md",
+    "README.md",
+    "LICENSE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": [
+    "./dist/spreadsheetpreview.esm.js",
+    "./dist/spreadsheetpreview.script.js"
+  ],
+  "peerDependencies": {
+    "react": ">=18",
+    "vue": ">=3"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/spreadsheetpreview.d.ts",
+      "import": "./dist/spreadsheetpreview.esm.js"
+    },
+    "./element": {
+      "types": "./dist/spreadsheetpreview.d.ts",
+      "import": "./dist/spreadsheetpreview.esm.js"
+    },
+    "./custom-elements": {
+      "types": "./dist/custom-elements.d.ts",
+      "default": "./dist/custom-elements.d.ts"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js"
+    },
+    "./vue": {
+      "types": "./dist/vue.d.ts",
+      "import": "./dist/vue.js"
+    },
+    "./script": {
+      "types": "./dist/spreadsheetpreview.d.ts",
+      "default": "./dist/spreadsheetpreview.script.js"
+    }
+  }
+}
